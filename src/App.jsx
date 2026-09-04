@@ -7,13 +7,13 @@ import ContactV2 from './Components/ContactV2'
 function App() {
 
   return (
-    <>
+    <div className="">
       <HeroSectionV3/>
       <Projects />
       <About />
       <Skills />
       <ContactV2/>
-    </>
+    </div>
   )
 }
 

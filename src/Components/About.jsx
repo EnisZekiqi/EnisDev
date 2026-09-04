@@ -1,4 +1,3 @@
-import { useState, useEffect } from "react";
 import { motion } from "motion/react";
 
 const About = () => {
@@ -16,8 +15,26 @@ const About = () => {
   };
 
   const text =
-    "I am a web developer & designer based in Vushtrri-Kosovo. I specialize in Frontend Development, focusing on building interactive and quality websites.";
+    "I am a full-stack developer and designer based in Vushtrri, Kosovo. I build modern, interactive websites and applications, working across both frontend and backend technologies.";
 
+  const aboutPoints = [
+    {
+      title: "Full-Stack Development",
+      description: "Building responsive applications across the frontend and backend.",
+    },
+    {
+      title: "User-Centered Design",
+      description: "Creating clear, intuitive, and enjoyable digital experiences.",
+    },
+    {
+      title: "Modern Technologies",
+      description: "Working with React, Express.js, PostgreSQL, and other modern tools.",
+    },
+    {
+      title: "Continuous Growth",
+      description: "Learning, refining my process, and delivering thoughtful, reliable work.",
+    },
+  ];
 
 
   return (
@@ -46,8 +63,9 @@ const About = () => {
       </div>
 
       {/* Text Animation */}
-      <motion.p
-        className="relative text-md md:text-lg text-center lg:text-2xl font-medium mt-1 w-[80%] lg:w-[50%] text-black dark:text-[#fff] z-10"
+      <div className="flex flex-col lg:flex-row justify-between items-center gap-12 lg:gap-0 w-full p-8">
+        <motion.p
+        className="relative text-md md:text-lg z-[100] text-start lg:text-2xl font-medium mt-1 w-[80%] lg:w-[50%] text-black dark:text-[#fff] "
         variants={containerVariants}
         initial="hidden"
         whileInView="visible"
@@ -61,7 +79,26 @@ const About = () => {
         
       </motion.p>
 
-      {/* Skills Section */}
+        <motion.div
+        variants={containerVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{once:true}}
+        className="flex flex-col items-start h-full gap-4 justify-around">
+          {aboutPoints.map((item, index) => (
+            <motion.div
+            variants={letterVariants}
+            className="flex items-center gap-4" key={item.title}>
+              <span className="text-[#93A9E2]/50 dark:text-[#93A9E2]  text-3xl">{String(index + 1).padStart(2, "0")}</span>
+              <div>
+                <h3 className="font-medium text-black dark:text-white">{item.title}</h3>
+                <p className="mt-1 max-w-xs text-sm text-black/60 dark:text-white/60">{item.description}</p>
+              </div>
+            </motion.div>
+          ))}
+        </motion.div>
+
+      </div>
       
     </div>
   );

@@ -1,5 +1,5 @@
 import { useState,useEffect } from "react";
-import { SiTailwindcss, SiFramer,SiDrizzle  } from "react-icons/si";
+import { SiTailwindcss, SiFramer, SiDrizzle, SiExpress, SiNodedotjs } from "react-icons/si";
 import { FaReact, FaTools } from "react-icons/fa";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -10,6 +10,16 @@ const Skills = () => {
     description: "Building robust, responsive websites using modern frameworks.",
     icon: <FaReact className="text-blue-500 drop-shadow-[0_0_10px_rgba(59,130,246,0.7)]" />,
     skills: ["React", "JavaScript", "TypeScript"],
+  },
+  {
+    category: "Backend Development",
+    description: "Building scalable server-side applications and APIs.",
+    icon: (
+      <span className="flex items-center gap-1">
+        <SiNodedotjs className="text-green-400 drop-shadow-[0_0_10px_rgba(74,222,128,0.7)]" />
+      </span>
+    ),
+    skills: ["Express.js", "Node.js"],
   },
   {
     category: "Interactive Design",
@@ -33,7 +43,7 @@ const Skills = () => {
     category: "Database Tools",
     description: "Working with modern database tools and backend services.",
     icon: <SiDrizzle className="text-green-400 drop-shadow-[0_0_10px_rgba(74,222,128,0.7)]" />,
-    skills: ["Drizzle ORM", "Supabase"],
+    skills: ["Drizzle ORM", "Postgresql"],
   }
 ];
 
