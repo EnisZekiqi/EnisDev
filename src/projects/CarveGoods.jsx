@@ -104,7 +104,7 @@ const ProjectImage = ({ src, alt, label, large = false }) => {
 
 const CarveGoods = () => {
     return (
-        <main className="mx-auto w-full max-w-6xl p-0 text-text">
+        <main className="mx-auto w-full max-w-6xl px-4 text-text">
             <header className="max-w-3xl pt-16">
                 <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-primary">{carveGoods.eyebrow}</p>
                 <h1 className="text-5xl font-light tracking-tight sm:text-7xl">{carveGoods.title}</h1>

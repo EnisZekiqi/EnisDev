@@ -242,11 +242,11 @@ const [selectedProject,setSelectedProject]=useState(null)
               </div>
 
               <div className="grid h-full grid-cols-2 grid-rows-2">
-                <span onClick={()=>setSelectedProject(item)} className="col-start-2 row-start-1 flex items-center justify-between bg-text px-2 text-xs font-medium text-background">
+                <span onClick={()=>setSelectedProject(item)} className="col-start-2 row-start-1 flex items-center justify-between bg-text px-2 text-[10px] sm:text-xs font-medium text-background">
                   Learn more
                   <ArrowRight
                     size={16}
-                    className="rotate-45 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:rotate-0 group-focus-visible:rotate-0 [@media(hover:none)]:rotate-0"
+                    className="rotate-45 hidden md:block transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:rotate-0 group-focus-visible:rotate-0 [@media(hover:none)]:rotate-0"
                   />
                 </span>
 
