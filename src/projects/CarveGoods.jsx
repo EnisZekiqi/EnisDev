@@ -1,7 +1,9 @@
 import carveGoodsHero from './assets/CarveGoods.png'
-import carveSignUp from './assets/carveSignUp.png'
+import carveSignUp from './assets/carveSignup.png'
 import carveProducts from './assets/carveProducts.png'
 import carveCart from './assets/carveCart.png'
+import carveProfile from './assets/carveProfile.png'
+
 const carveGoods = {
     title: "Carve Goods",
     eyebrow: "Full-stack e-commerce platform",
@@ -27,7 +29,7 @@ const carveGoods = {
         {
             title: "URL-driven filtering",
             description: "Product filters are stored in the URL query string, so a filtered page can be shared with someone else and still be restored after a refresh.",
-            image: null,
+            image: carveProfile,
             imageAlt: "Carve Goods filtered product results",
             imageLabel: "Add a screenshot of filtered results and the corresponding URL parameters",
         },
