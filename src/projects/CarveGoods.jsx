@@ -3,7 +3,8 @@ import carveSignUp from './assets/carveSignup.png'
 import carveProducts from './assets/carveProducts.png'
 import carveCart from './assets/carveCart.png'
 import carveProfile from './assets/carveProfile.png'
-
+import carveDashboard from './assets/carveDashboard.png'
+import carveAdmin from './assets/carveAdmin.png'
 const carveGoods = {
     title: "Carve Goods",
     eyebrow: "Full-stack e-commerce platform",
@@ -43,14 +44,14 @@ const carveGoods = {
         {
             title: "Profile and credential management",
             description: "The profile area gives users a place to review their account and update their credentials through validated forms connected to the backend API.",
-            image: null,
+            image: carveDashboard,
             imageAlt: "Carve Goods profile management page",
             imageLabel: "Add a screenshot of the profile or account settings page",
         },
         {
             title: "Admin product and member management",
             description: "Administrators can add, edit, and delete products, view registered members, and update account details from the admin experience.",
-            image: null,
+            image: carveAdmin,
             imageAlt: "Carve Goods admin dashboard",
             imageLabel: "Add a screenshot of the admin dashboard or product management screen",
         },

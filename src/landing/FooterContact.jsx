@@ -43,7 +43,7 @@ const FooterContact = () => {
                                 </p>
                                 <a
                                     href="mailto:enis_zekiqi@hotmail.com"
-                                    className="group mt-7 inline-flex w-fit items-center justify-between gap-4 rounded-full border border-border bg-text px-5 py-3.5 text-sm font-medium text-background transition-all duration-300 hover:-translate-y-1 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:w-auto sm:min-w-42"
+                                    className="group mt-7 inline-flex w-fit items-center justify-between gap-4 rounded-full border border-border bg-text px-4 py-2.5 text-sm font-medium text-background transition-all duration-300 hover:-translate-y-1 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background sm:w-auto sm:min-w-42"
                                 >
                                     <span className="flex items-center gap-3">
                                         <Mail size={17} />
@@ -68,7 +68,7 @@ const FooterContact = () => {
                                                 href="https://github.com/EnisZekiqi"
                                                 target="_blank"
                                                 rel="noreferrer"
-                                                className="flex items-center gap-2 rounded-full border border-primary/20 bg-primary px-5 py-3 text-sm font-medium text-background transition-all duration-300 hover:-translate-y-0.5 hover:border-primary hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                                                className="flex items-center gap-2 rounded-full border border-primary/20 bg-primary px-4 py-2.5 text-sm font-medium text-background transition-all duration-300 hover:-translate-y-0.5 hover:border-primary hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                                             >
                                                 <FaGithub size={18} />
                                                 GitHub
@@ -77,7 +77,7 @@ const FooterContact = () => {
                                                 href="https://www.linkedin.com/in/enis-zekiqi-090b692b9/"
                                                 target="_blank"
                                                 rel="noreferrer"
-                                                className="flex items-center gap-2 rounded-full border border-primary/20 bg-primary px-5 py-3 text-sm font-medium text-background transition-all duration-300 hover:-translate-y-0.5 hover:border-primary hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                                                className="flex items-center gap-2 rounded-full border border-primary/20 bg-primary px-4 py-2.5 text-sm font-medium text-background transition-all duration-300 hover:-translate-y-0.5 hover:border-primary hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                                             >
                                                 <CiLinkedin size={19} />
                                                 LinkedIn

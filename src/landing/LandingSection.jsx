@@ -55,7 +55,7 @@ const LandingPage = () => {
           <h1 className="text-7xl block lg:hidden text-text transition-all duration-300 font-medium text-balance tracking-tighter">Dev Story In Code</h1>
           <div className="space-y-5 lg:space-y-2">
             <h4 className="text-sm text-text max-w-lg">A developer driven to push beyond limits and adapt to every environment.Check his full story to find out who he really is </h4>
-            <button className="rounded-full bg-text flex items-center gap-1.5 text-background text-sm font-medium px-4 cursor-pointer py-2.5 group hover:bg-text/80 transition-all duration-300">Learn more <ArrowRight className='-rotate-45 group-hover:rotate-0 transition-all duration-300' size={18}/></button>
+            <a href="#work" className="rounded-full w-fit bg-text flex items-center gap-1.5 text-background text-sm font-medium px-4 cursor-pointer py-2.5 group hover:bg-text/80 transition-all duration-300">Learn more <ArrowRight className='-rotate-45 group-hover:rotate-0 transition-all duration-300' size={18}/></a>
           </div>
         </div>
 

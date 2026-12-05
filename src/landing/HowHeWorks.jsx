@@ -50,6 +50,7 @@ const HowHeWorks = () => {
         initial={{opacity:0}}
         animate={{opacity:1}}
         transition={{calm}}
+        id="work"
         className="flex w-full flex-col items-center gap-10 px-6 py-24">
             <div className="space-y-2 text-start w-full">
                 
