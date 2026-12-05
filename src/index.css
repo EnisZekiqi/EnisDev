@@ -1,14 +1,57 @@
 @import "tailwindcss";
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@import "lenis/dist/lenis.css";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
 
+@theme {
+  --font-sans: "Onest", sans-serif;
+  --font-display: "Funnel Display", sans-serif;
 
+  --color-background: #EDF2F5;
+  --color-surface: #FFFFFF;
+  --color-section: #E1E9EE;
+  --color-steel: #AFC1CE;
+  --color-border: #AFC1CE;
+  --color-text: #172632;
+  --color-muted: #71818E;
+  --color-primary: #527A92;
+  --color-secondary: #7898AC;
+  --color-accent: #7898AC;
+}
+
+body,
+body * {
+  font-family: var(--font-sans);
+}
+
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+}
+
+[data-theme="dark"] {
+  --color-background: #0f0f12;
+  --color-surface: #1e232b;
+  --color-section: #171F2A;
+  --color-steel: #344657;
+  --color-border: #344657;
+  --color-text: #f5f7fa;
+  --color-muted: #8997A4;
+  --color-primary: #9DB7C8;
+  --color-secondary: #6F91A7;
+  --color-accent: #6F91A7;
+}
 
 :root {
   line-height: 1.5;
   font-weight: 400;
 
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
+  color: var(--color-text);
+  background-color: var(--color-background);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -18,23 +61,4 @@
 
 html{
   scroll-behavior: smooth;
-}
-
-
-
-
-
-
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
 }
