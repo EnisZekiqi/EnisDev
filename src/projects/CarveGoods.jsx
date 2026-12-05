@@ -1,25 +1,26 @@
-// Add screenshots to src/projects/assets/ and import them here when ready.
-// Example: import carveHeroImage from "./assets/carve-hero.png";
-
+import carveGoodsHero from './assets/CarveGoods.png'
+import carveSignUp from './assets/carveSignUp.png'
+import carveProducts from './assets/carveProducts.png'
+import carveCart from './assets/carveCart.png'
 const carveGoods = {
     title: "Carve Goods",
     eyebrow: "Full-stack e-commerce platform",
     description:
         "Carve Goods is a full-stack e-commerce app with email OTP login, product browsing, search and filters, favorites, a shopping cart, profile management, and an admin dashboard. It was my first full-stack project and helped me understand how a frontend, API, and database work together.",
     // Replace null with imported images as you add them.
-    heroImage: null,
+    heroImage: carveGoodsHero,
     features: [
         {
             title: "Email OTP authentication",
             description: "Users sign in with their email and a one-time verification code. This introduced the complete authentication flow, including form validation, loading states, errors, and protected account areas.",
-            image: null,
+            image: carveSignUp,
             imageAlt: "Carve Goods email OTP login screen",
             imageLabel: "Add a screenshot of the email login or OTP verification screen",
         },
         {
             title: "Product browsing and discovery",
             description: "The storefront lets users browse products, search by name, filter by category and price range, and sort by product name or price.",
-            image: null,
+            image: carveProducts,
             imageAlt: "Carve Goods product listing page",
             imageLabel: "Add a screenshot of the product listing with search and filters visible",
         },
@@ -33,7 +34,7 @@ const carveGoods = {
         {
             title: "Favorites and shopping cart",
             description: "Users can save products to their favorites, add products to the cart, and move products between the favorites list and cart while keeping the experience easy to understand.",
-            image: null,
+            image: carveCart,
             imageAlt: "Carve Goods favorites and shopping cart interface",
             imageLabel: "Add a screenshot showing the favorites page, cart, or both states",
         },

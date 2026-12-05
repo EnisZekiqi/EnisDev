@@ -1,7 +1,7 @@
 import kanzoHeroImage from "./assets/kanzohero.png";
-import kanzoDashboard from "./assets/kanzodashboard.PNG"
+import kanzoDashboard from "./assets/kanzodashboard.png"
 import kanzoTask from './assets/kanzoTask.png'
-import kanzoVerify from './assets/kanzoVerify.PNG'
+import kanzoVerify from './assets/kanzoVerify.png'
 import kanzoNotification from './assets/kanzoNotification.png'
 import kanzoStrike from './assets/kanzoStrike.png'
 
